@@ -1,0 +1,18 @@
+# Python environments & caches
+.venv/
+venv/
+.python/
+.mplconfig/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+catboost_info/
+
+# Raw uncurated source downloads (keep curated dataset in data/)
+data/raw/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.zip
+*.log
